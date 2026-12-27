@@ -1,0 +1,18 @@
+EQ MOBILE BETA 0.7.2 · EQ STUDIO BETA 0.1
+INSTALLAZIONE / ACTUALIZACIÓN
+1. Extraer el ZIP y subir TODOS los archivos de esta carpeta a la raíz del mismo repositorio GitHub Pages que usa EQ Mobile. Reemplazar los archivos homónimos. No subir el ZIP comprimido.
+2. Esperar que GitHub Pages publique. Abrir la URL habitual, cerrar y volver a abrir la PWA si aún muestra la versión anterior. Studio: misma URL, añadiendo studio.html.
+3. Los registros existentes se conservan (misma clave de datos de 0.7.0); se añaden los nuevos campos al usarlos. Guardar copia de seguridad antes de actualizar. No borrar el almacenamiento de Safari si desea conservar los datos.
+4. App local: los datos y documentos no se sincronizan entre diferentes navegadores o dispositivos. El PIN es un mecanismo de demostración, no autenticación de servidor. No introducir datos reales sensibles en esta beta.
+5. Biblioteca: índice de 361 enlaces y 21 portales; los PDF no están incluidos en el ZIP. Importar copias autorizadas (64 MB por PDF), o descargar desde la fuente cuando los permisos y CORS lo permiten. El lector funciona offline con los PDF guardados; el texto scaneado sin capa de texto requiere OCR externo. Los backups JSON no incluyen los archivos binarios de IndexedDB.
+6. Las áreas por municipio/barrio se basan en el directorio, con un contorno rectangular aproximado; el dibujo poligonal es editable. La ruta es una heurística de proximidad, no un navegador con tiempos de tráfico. Los mapas base necesitan conexión.
+7. EQ Bot es local, no IA generativa remota. Busca registros, índice, texto de PDFs y experiencias revisadas, prepara formularios y no realiza cambios sin confirmación. No sustituye a procedimientos oficiales ni formación.
+8. Para un equipo provisional sin GPS válido, se registra la dirección, pero no se inventa una ubicación. Añadir coordenadas verificadas en la ficha para mostrarlo en mapa.
+9. El archivo integrity071.json contiene hashes de recursos estáticos para la diagnosis. No es una firma criptográfica independiente.
+
+10. 0.7.2: Studio mantiene el mismo origen y almacenamiento cuando el navegador lo permite. Zonas DEMO rectangulares ilustrativas, no límites administrativos. Pruebas estáticas de sintaxis realizadas; pruebas de navegador y dispositivo pendientes. No instalar sobre datos reales sin backup.
+
+11. Actualización visual: iconos de escritorio extraídos de la referencia del usuario, cabecera EQ común y barra inferior fija. Versiones funcionales conservadas: Mobile 0.7.2 y Studio 0.1.
+12. Mobile: publica TODOS los archivos de su ZIP en el repositorio habitual. Studio integrado: misma URL añadiendo studio.html.
+13. Studio independiente: publica TODOS los archivos de su ZIP en su propio repositorio Pages, incluida la entrada index.html, el núcleo y mobile.html (necesario para Sandbox). El manifiesto de Studio instala studio.html. Ambos comparten el almacenamiento solo si se abren en el mismo origen, navegador y contenedor; no hay sincronización entre dispositivos ni autentificación de servidor. Si las PWA de iOS aíslan el almacenamiento, utiliza Studio integrado en Mobile. Recarga Mobile después de publicar cambios en Studio. No abras sesiones simultáneas para editar los mismos registros.
+14. Si el icono instalado no cambia, elimina solo el acceso directo (no borres los datos del navegador) y vuelve a instalar desde Safari o el navegador compatible. Haz backup de registros antes de actualizar.

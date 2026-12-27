@@ -1,0 +1,33 @@
+{
+  "version": "0.7.2",
+  "sha256": {
+    "LEAFLET-LICENSE.txt": "dd4864d8fd6c7c1c984669492beed304b263d68b183c390e10159191d3ba6458",
+    "LEEME.txt": "46d01d9879efa88121091aac493f04fd29addb5e41b29efdc6e4e3223c3159af",
+    "LIBERATION-LICENSE.txt": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b",
+    "LiberationSans-Bold.ttf": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc",
+    "LiberationSans-Regular.ttf": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f",
+    "PDFJS-LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "QR-LICENSE.txt": "ad72fc115830dfd19bb029f83db6be6ed194e3ab95a5f98d87f1bfb8eded20fa",
+    "catalogo_componenti.json": "554e5c5ef398fbc6f0ec14255f5e94d06f0df446cd084305a92444e4f4204085",
+    "eq071.css": "d620332874be10c1ee0c421a2a5b444a4a2bafdf441c046da94145deb6b1c37d",
+    "eq071.js": "b7e6dace7b1b5f2a4884a96b7c9ca820f0880ae6f8e1dd82848985f7c59d229c",
+    "icon-192.png": "3eac2680d310b503f56dec60be4ae0b78868f01199e4f9c58fc5a4a971c86501",
+    "icon-512.png": "7e1c1cbfc6896a0c14afaba265ae2e58c5e4559615fa90ed119c368c2f414df5",
+    "index.html": "6c15175207cd264cefd600647ccde641dec262858d58c091e7201a70df976d05",
+    "indice_biblioteca.json": "a90583d74b79e4e31e5531c4197a49ffba12f6526c329381d61aeb83456be7b8",
+    "leaflet.css": "bafbddc1f5364bf4c8932c7472afd94ad0934c68921706129b99ad87a90418de",
+    "leaflet.js": "708cede4838c3fc3d668010bace1d695ee360568b8ff1918041f775b022adfa2",
+    "logo-full.png": "07443479cd5002599fc2dc43cb020389c4569e8db3973e3a312039cdfc4e653f",
+    "logo-symbol.png": "95bae8f1df264ba0bf5d9b01ec2ddda56af1661c069ecea142be9a5ba37c0ccd",
+    "manifest.webmanifest": "ec58a5e12ff0626e4e57b387ed9c4b4ef70ed6955c90fb29ee949891b57afcef",
+    "mobile.html": "549cbd4fc67f650b766f5c6be52e8ffc4e21fdc1f5b13fea8ca673133a7bfeff",
+    "pdf-viewer.mjs": "0d29c4871eff0b72f3896825f2673ddf7dfbccf815a7095a5d14f5aa68fab0e5",
+    "pdf-worker.mjs": "7fc442c268d107d656755252cf38c422a88e825b7f0caaac6a5f58364dff4179",
+    "qrcode.js": "dae7d4f2e6d7b9504f75458d920587782583ae6ab76fa8b4474b74d66b599f5d",
+    "studio-icon-192.png": "0fa332c42eeff42c63602e495379e3630c0dfe1fe7d9faf7610d96f6ab2eb261",
+    "studio-icon-512.png": "0e20c507de6e9061a62281bbf9f06ede4144ec5f220b63f39c71bdaf30e10c20",
+    "studio.html": "1160ac7e5dc14cee00dfa43172da53ad37abf422ef6305a9ec22bc41fc2b7ac4",
+    "studio.webmanifest": "7a82b1397208193030905ba14c759cec6300b29bf160f11a4c53b89468166985",
+    "sw.js": "5ae71714f61fcfa5c6c6b25f58237fb4f6edf594ed189a04d9037e1614aecff7"
+  }
+}

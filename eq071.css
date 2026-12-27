@@ -1,0 +1,28 @@
+/* EQ Elevate extensions */
+#eq71ZoneMap{height:clamp(280px,48vh,580px);width:100%;border-radius:16px;overflow:hidden;background:var(--card,#eef2f8)}
+.eq71Components details{margin:8px 0}.eq71Components summary{font-weight:650;cursor:pointer;padding:9px 0}
+.eq71Seq{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}.eq71Seq .actions{display:flex;flex-wrap:nowrap}
+#eq71PdfViewport{position:relative;max-width:100%;overflow:auto;background:white;min-height:80px}#eq71PdfCanvas{display:block;max-width:none}#eq71PdfHighlights{position:absolute;top:0;left:0;pointer-events:none}#eq71PdfHighlights span{position:absolute;background:rgba(255,209,0,.42);border-radius:2px;mix-blend-mode:multiply}
+.eq71Chat{display:grid;gap:8px;margin:12px 0}.eq71Message{max-width:95%;padding:14px;border:1px solid #8794a94d;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere}.eq71Message.mine{justify-self:end;background:#2465aa;color:white}
+#eq71Tour{position:fixed;z-index:1800;bottom:calc(12px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(92vw,480px);box-shadow:0 12px 48px #10264866;border:2px solid #4388de}.eq71Focus{outline:4px solid #f4b52a!important;outline-offset:3px}
+#eq71OfficeSelected{margin:0 0 10px}#eq71LibRows .item,#eq71LibRows button{overflow-wrap:anywhere}#eq71PdfHits{display:flex;flex-wrap:wrap;gap:4px;max-height:160px;overflow:auto}#eq71PdfHits .btn{width:auto}.eq71Seq button{min-width:42px}
+.home-dropdown{max-height:min(76vh,620px);overflow-y:auto;overscroll-behavior:contain}
+.eq71Components details summary{overflow-wrap:anywhere}
+.eq71Record{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;font-size:12px}
+/* Control centre: large interactive map, compact controls in landscape and on TV. */
+.eq71ControlGrid{display:grid;grid-template-areas:"side" "map";gap:12px;min-width:0}
+.eq71ControlMap{grid-area:map;min-width:0}.eq71ControlSide{grid-area:side;display:grid;gap:8px;align-content:start;min-width:0}
+#eq71OfficeSelected:empty{display:none;margin:0}
+.eq71ControlSide .map-filter-details613{margin:0}
+#eq71ZoneMap{margin:10px 0}
+#eq71ZoneMap ~ .actions{margin-bottom:8px}
+@media(min-width:780px),(orientation:landscape) and (min-width:650px){
+ .eq71ControlGrid{grid-template-columns:minmax(0,1fr) minmax(230px,29%);grid-template-areas:"map side";align-items:start}
+ .eq71ControlCenter .map-kpis613{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ .eq71ControlCenter .map-kpi613{min-height:51px;padding:5px 8px 5px 12px}
+ .eq71ControlCenter .map-kpi613 strong{font-size:19px;margin:2px 0}
+ .eq71ControlCenter .map-kpi613 span{font-size:10px}
+ .eq71ControlCenter #officeDashboardMap.map-big613{height:clamp(280px,calc(100dvh - 200px),850px)}
+ .eq71ControlCenter .map-filter-details613 summary{padding:10px}
+ .eq71ControlSide .btn{min-height:38px;padding:7px 10px}
+}
