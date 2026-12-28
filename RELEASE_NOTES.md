@@ -1,0 +1,3 @@
+# NStudio Beta 0.2.0
+Independent application, restricted to active company Admin/Office accounts using NCloud. New aqua identity, fixed menu, resource integrity check.
+Available: category-based module reorder, draft organization chart, custom required/optional form fields and choices, welcome checklist, vehicle inventory template, company branding, read-only category preview, NSimulator draft with multiple lifts and JSON export for NMonitor. Drafts are in memory and can be exported; no remote publication, user impersonation or grants. Changes to forms, roles and stock do not yet propagate to NMobile. English base. Native app, complete localization and server-side version control are future work.

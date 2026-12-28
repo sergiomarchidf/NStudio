@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "name": "app.js",
+      "sha256": "9b405c14b3fd91897f0378af7a8f3073f988720c3ea1359a0bf69ec5d04f270e"
+    },
+    {
+      "name": "cloud.js",
+      "sha256": "c336a51345ba47b3b9da03c410dd4752ec809799fe1ff10e0459b8d84bc52ad2"
+    },
+    {
+      "name": "common.js",
+      "sha256": "761b67d55dc21c5cfaf3af0da276d93f0e3f8073566a7173091d1c5bf2337d56"
+    },
+    {
+      "name": "icon-192.png",
+      "sha256": "586f854c84d18fb90c20cf3a86919a6de636ecbdf28981789eb6c2deb4c71e50"
+    },
+    {
+      "name": "icon-512.png",
+      "sha256": "ba06abbdb199c20cec629dd865f886a5f4d11a1efd7c962e431e90226e9a0ceb"
+    },
+    {
+      "name": "index.html",
+      "sha256": "e6cea316f46dab24e4f57710165ad88168cc792fe98bb123fcf25349ecabda8a"
+    },
+    {
+      "name": "logo-symbol.png",
+      "sha256": "586f854c84d18fb90c20cf3a86919a6de636ecbdf28981789eb6c2deb4c71e50"
+    },
+    {
+      "name": "manifest.webmanifest",
+      "sha256": "81b32751d16ee1957e92e2760a8ebfafb40cfe84e650d883db4ce693003961b8"
+    },
+    {
+      "name": "ui.css",
+      "sha256": "35154c2fd64123512fb1a601091e801268acdabdf57f24af6dec4aaae275256e"
+    }
+  ]
+}
